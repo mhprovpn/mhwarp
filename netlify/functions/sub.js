@@ -37,7 +37,7 @@ export async function handler(event) {
       headers: {
         "Content-Type": "application/json; charset=utf-8",
         "Content-Disposition": 'inline; filename="mhwarp_hiddify.json"',
-        "profile-title": "MASQUE-To-Hiddify-AUTO",
+        "profile-title": "@mhwarp_bot",
         "Cache-Control": "no-store"
       },
       body
