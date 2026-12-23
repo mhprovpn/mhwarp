@@ -1,0 +1,8 @@
+[functions]
+  directory = "netlify/functions"
+
+[[redirects]]
+  from = "/sub"
+  to = "/.netlify/functions/sub"
+  status = 200
+  
